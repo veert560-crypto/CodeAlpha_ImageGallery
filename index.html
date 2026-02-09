@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Modern Image Gallery | CodeAlpha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero">
+  <div class="hero-content">
+    <h1>Explore Stunning Moments</h1>
+    <p>A modern image gallery built with HTML, CSS & JavaScript</p>
+    <a href="#gallery" class="hero-btn">View Gallery</a>
+  </div>
+
+  <div class="hero-images">
+    <div style="background-image:url(image/old-black-background-grunge-texture-blackboard-chalkboard-concrete.jpg)"></div>
+    <div style="background-image:url(image/photo.avif)"></div>
+    <div style="background-image:url(image/picture.avif)"></div>
+  </div>
+</section>
+
+
+<h1 class="title">Image Gallery</h1>
+
+<div class="filters">
+  <button onclick="filterImages('all')" class="active">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('city')">City</button>
+  <button onclick="filterImages('tech')">Tech</button>
+</div>
+
+<div class="gallery" id="gallery">
+  <div class="card nature" data-img="image/nature 1.jpg" onclick="openLightbox(this)"></div>
+  <div class="card nature" data-img="image/nature 2.jpg" onclick="openLightbox(this)"></div>
+  <div class="card city" data-img="image/city 1.jpg" onclick="openLightbox(this)"></div>
+  <div class="card city" data-img="image/city 2.jpg" onclick="openLightbox(this)"></div>
+  <div class="card tech" data-img="image/tech 1.jpg" onclick="openLightbox(this)"></div>
+  <div class="card tech" data-img="image/tech 2.jpg" onclick="openLightbox(this)"></div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <span class="counter" id="counter"></span>
+  <button class="nav prev" onclick="changeImage(-1)">❮</button>
+  <img id="lightbox-img">
+  <button class="nav next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
